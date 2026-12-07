@@ -32,7 +32,7 @@
   var awaitingTraumaAnswer = false;
   var traumaCountdownDuration = 180;
   var traumaCountdown = null;
-  var arrivalMessage = "AV has arrived. You survived, choom!";
+  var arrivalMessage = "AV T-1410: patient NC-57442 secured. Administering stimulants. Patient is alive extracting.";
   var history = [];
   var historyIndex = 0;
   var outputVersion = 0;
@@ -215,11 +215,15 @@
 
     unlockSecretBadge();
     var requestVersion = outputVersion;
-    queueOutput(command, [{ text: "TRAUMA TEAM INTERNATIONAL — emergency line connected." }])
-      .then(function () {
-        if (requestVersion !== outputVersion) return;
-        return queueOutput("", [{ text: "Do you have a Platinum subscription? (yes / no)" }]);
-      })
+    var localHour = new Date().getHours();
+    var greeting = localHour >= 5 && localHour < 12
+      ? "morning"
+      : localHour >= 12 && localHour < 18
+        ? "afternoon"
+        : "evening";
+    queueOutput(command, [{
+      text: "TRAUMA TEAM INTERNATIONAL — Good " + greeting + ", user. Are you a Platinum client? (yes / no)"
+    }])
       .then(function () {
         if (requestVersion !== outputVersion) return;
         awaitingTraumaAnswer = true;
@@ -314,7 +318,9 @@
     if (command === "yes") {
       startTraumaCountdown();
       var responseVersion = outputVersion;
-      queueOutput(command, [{ text: "Platinum client confirmed. AV dispatched. Estimated arrival: 3 minutes. Stay where you are, choom." }])
+      queueOutput(command, [{
+        text: "Trauma Team emergency extraction unit dispatched. ETA: 180 seconds. Your premium plan covers 90% of the estimated rescue and treatment costs."
+      }])
         .then(function () {
           if (responseVersion === outputVersion) addTraumaDispatch();
         });
