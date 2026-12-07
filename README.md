@@ -31,6 +31,6 @@ The GitHub Pages address currently returns a 404. Publish the site through GitHu
 - HTML5 for the three pages and their shared navigation and footer.
 - CSS3 for layout, responsive styling, and the shared color palette.
 - Plain JavaScript for the mobile navigation, active-page link, and current footer year.
-- Google Fonts: Outfit, Instrument Serif, and IBM Plex Mono, with system font fallbacks.
+- Google Fonts: Archivo Black for headings and Space Grotesk for body text, with system font fallbacks.
 
 No frameworks, build tools, or dependencies are required. Open `index.html` in a browser to view the site locally.

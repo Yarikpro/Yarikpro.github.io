@@ -8,7 +8,7 @@
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,8 +16,8 @@
   <header class="site-header">
     <div class="wrap header-bar">
       <a class="brand" href="index.html">
-        <img src="images/mark.svg" alt="" width="30" height="30">
-        <span>Yarik</span>
+        <img src="images/yarik.webp" alt="" width="40" height="30">
+        <span>Yariktf2</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="nav-toggle-bars" aria-hidden="true"></span>
@@ -45,56 +45,97 @@
     <section class="section" aria-label="Project list">
       <div class="wrap">
         <ol class="project-list">
-          <li class="project" id="better-ui">
+          <li class="project" id="project1">
+            <img src="images/project1.png" alt="Logic gates built on an electronic breadboard">
             <p class="project-index">01</p>
             <div>
-              <h2>BetterUI</h2>
-              <p>Adds more options to the screen. The repository is original work and is licensed under GPL-3.0, so anyone can read how the add-on is put together.</p>
+              <h2>Logic Gates on a Breadboard — Group Project (Team 26)</h2>
+              <p>For our Principles of Information Systems group project, my team (Team 26) built logic gates on an electronic breadboard. Using push buttons as inputs and an LED as the output, we showed how AND and OR gates work in real hardware: with AND, the light turns on only when both buttons are pressed, while with OR, pressing either button is enough.</p>
+              <p>My role was video editor. I edited and put together the final video myself, without using AI tools: I cut the footage, arranged the scenes and made sure each gate was clearly demonstrated.</p>
+              <p class="skills-label">Skills:</p>
               <ul class="tags">
-                <li>Interface</li>
-                <li>GPL-3.0</li>
+                <li>basic circuits</li>
+                <li>breadboard wiring</li>
+                <li>Boolean logic</li>
+                <li>video editing</li>
+                <li>teamwork</li>
               </ul>
+              <div class="project-video">
+                <iframe src="https://www.youtube.com/embed/OgHKeJAoXx4" title="Logic Gates on a Breadboard — Group Project (Team 26)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <a class="video-link" href="https://www.youtube.com/watch?v=OgHKeJAoXx4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
             </div>
-            <a class="repo-link" href="https://github.com/Yarikpro/BetterUI">Repository</a>
           </li>
-          <li class="project" id="advanced-custom-roles">
+          <li class="project" id="project2">
+            <img src="images/project2.png" alt="Students presenting during the Hour of Code lesson">
             <p class="project-index">02</p>
             <div>
-              <h2>Advanced Custom Roles</h2>
-              <p>An SCP: Secret Laboratory plugin that lets a host create roles from config files. The GitHub copy is a fork of that plugin, kept so the config-only workflow stays easy to find.</p>
+              <h2>Hour of Code — Teaching Kids to Code (Team 26)</h2>
+              <p>For the Hour of Code project, our team (Team 26) visited a local school and ran a coding lesson for 5th, 6th and 7th grade students. The whole session was held in Azerbaijani so that every child could follow along easily.</p>
+              <p>After a short introduction, we guided the students through a coding activity in which they programmed a robot to clean garbage from the ocean. Step by step, they learned to give the robot instructions and fix their mistakes. Every student completed the activity, and the kids left happy and excited about programming.</p>
+              <p>My role was twofold: during the lesson I helped the students one-on-one when they got stuck, and afterwards I edited the project video myself.</p>
+              <p class="skills-label">Skills:</p>
               <ul class="tags">
-                <li>Plugin</li>
-                <li>SCP:SL</li>
-                <li>Fork</li>
+                <li>teaching and explaining</li>
+                <li>teamwork</li>
+                <li>communication</li>
+                <li>basic programming concepts</li>
+                <li>video editing</li>
               </ul>
+              <div class="project-video">
+                <iframe src="https://www.youtube.com/embed/K6DnXxuGZg8" title="Hour of Code — Teaching Kids to Code (Team 26)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <a class="video-link" href="https://www.youtube.com/watch?v=K6DnXxuGZg8" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
             </div>
-            <a class="repo-link" href="https://github.com/Yarikpro/AdvancedCustomRoles">Repository</a>
           </li>
-          <li class="project" id="portfolio">
+          <li class="project" id="project3">
             <p class="project-index">03</p>
             <div>
-              <h2>This portfolio</h2>
-              <p>A three-page site — Home, About, and Projects — with one stylesheet and one script. It is the Ada University website project in this repository.</p>
+              <h2>Robotics — LEGO Mindstorms Robot (Team 26)</h2>
+              <p>In the robotics project, our team (Team 26) designed and built a robot with LEGO Mindstorms and programmed it to drive through a track. Everyone on the team took part, and I took on a big share of the work: I helped build the robot and also edited the project video.</p>
+              <p>The project did not go perfectly. We had serious trouble connecting the robot to the computer, which cost us a lot of time for programming and testing. In the end we managed to complete only one of the tracks. Still, the project taught me how much hardware problems can affect a plan, and how important it is to test early and leave time for unexpected issues.</p>
+              <div class="robot-gallery" aria-label="LEGO Mindstorms robot photos">
+                <button class="robot-photo" type="button" data-lightbox aria-label="View photo of a LEGO Mindstorms robot in the lab">
+                  <img src="images/project3.jpg" alt="Yaroslav holding a LEGO Mindstorms robot in the lab" width="784" height="1401" loading="lazy">
+                </button>
+                <button class="robot-photo" type="button" data-lightbox aria-label="View close-up photo of a LEGO Mindstorms robot">
+                  <img src="images/project3-2.jpg" alt="Close-up of a LEGO Mindstorms robot being worked on" width="795" height="1414" loading="lazy">
+                </button>
+              </div>
+              <p class="skills-label">Skills:</p>
               <ul class="tags">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
+                <li>robot building</li>
+                <li>LEGO Mindstorms</li>
+                <li>troubleshooting</li>
+                <li>teamwork</li>
+                <li>video editing</li>
               </ul>
+              <div class="project-video">
+                <iframe src="https://www.youtube.com/embed/xHoTwMRt9dQ" title="Robotics — LEGO Mindstorms Robot (Team 26)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <a class="video-link" href="https://www.youtube.com/watch?v=xHoTwMRt9dQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
             </div>
-            <a class="repo-link" href="https://github.com/Yarikpro/Yarikpro.github.io">Repository</a>
           </li>
         </ol>
       </div>
     </section>
   </main>
 
+  <dialog class="photo-lightbox" id="photo-lightbox" aria-label="Robot photo preview">
+    <button class="lightbox-close" type="button" aria-label="Close photo">
+      <span>Close</span>
+      <span aria-hidden="true">×</span>
+    </button>
+    <img class="photo-lightbox-image" alt="">
+  </dialog>
+
   <footer class="site-footer">
     <div class="wrap footer-bar">
       <div>
-        <p class="footer-name">Yarik</p>
-        <p class="footer-note">Software engineer · Ada University</p>
+        <p class="footer-name">Yaroslav Medvediev</p>
+        <p class="footer-note">Computer Science · Ada University · International student</p>
       </div>
-      <p class="footer-copy">© <span data-year>2026</span></p>
+      <p class="footer-copy">© <time datetime="2026-12-07">07.12.2026</time></p>
       <a class="github-link" href="https://github.com/Yarikpro/Yarikpro.github.io" aria-label="GitHub">
         <svg viewBox="0 0 16 16" aria-hidden="true">
           <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>

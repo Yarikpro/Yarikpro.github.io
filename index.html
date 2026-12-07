@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yarik — Home</title>
+  <title>Yaroslav Medvediev — Home</title>
   <meta name="description" content="Yaroslav is a computer science student interested in programming, technology, and game development.">
   <link rel="icon" href="images/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="home-page">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-bar">
       <a class="brand" href="index.html">
-        <img src="images/mark.svg" alt="" width="30" height="30">
-        <span>Yarik</span>
+        <img src="images/yarik.webp" alt="" width="40" height="30">
+        <span>Yariktf2</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="nav-toggle-bars" aria-hidden="true"></span>
@@ -36,10 +36,11 @@
   <main id="main">
     <section class="hero">
       <div class="wrap hero-grid">
+        <img class="profile-photo hero-photo" src="images/profile.png" alt="Profile photo of Yaroslav" width="176" height="176" fetchpriority="high">
         <div>
           <p class="kicker">Computer science student</p>
-          <h1>Yarik</h1>
-          <p class="lede">I build software other people can run and change: game-server plugins, small interface add-ons, and this website for Ada University.</p>
+          <h1>Yaroslav Medvediev</h1>
+          <p class="lede">Abitionius guy, with a great heart, kind. Playing,coding,working, learning at ADA University</p>
           <div class="actions">
             <a class="btn btn-primary" href="projects.html">View projects</a>
             <a class="btn btn-ghost" href="about.html">About me</a>
@@ -47,14 +48,18 @@
         </div>
         <p class="hero-aside">Three public repositories. No framework on this site — just HTML, CSS, and JavaScript.</p>
       </div>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Game developer · ADA University student · Gamer</span>
+        </div>
+      </div>
     </section>
 
     <section class="profile-section" aria-labelledby="profile-heading">
       <div class="wrap">
         <div class="profile-card">
-          <img class="profile-photo" src="images/profile.png" alt="Profile photo of Yaroslav" width="176" height="176" loading="lazy">
           <p class="kicker">A little about me</p>
-          <h2 id="profile-heading">Curious by nature. Building with code.</h2>
+          <h2 id="profile-heading">Just vibing through life</h2>
           <div class="profile-copy">
             <p>My name is Yaroslav, and I am a computer science student with a strong interest in programming, technology, and game development. I have experience with C++ and Python and enjoy exploring how software and games are created.</p>
             <p>I am particularly passionate about video games, especially titles from Valve, such as Team Fortress 2, Counter-Strike, and Half-Life. My long-term ambition is to become a professional game developer and contribute to creating and improving games.</p>
@@ -74,26 +79,41 @@
           <li class="project">
             <p class="project-index">01</p>
             <div>
-              <h2><a href="projects.html#better-ui">BetterUI</a></h2>
-              <p>An interface add-on that puts more options on screen, published under GPL-3.0.</p>
+              <h2>Logic Gates on a Breadboard</h2>
+              <p>Team 26 built AND and OR gates on a breadboard with push buttons and an LED. I edited the project video myself, without AI.</p>
               <ul class="tags">
-                <li>Interface</li>
-                <li>GPL-3.0</li>
+                <li>ELECTRONICS</li>
+                <li>BOOLEAN LOGIC</li>
+                <li>VIDEO EDITING</li>
               </ul>
             </div>
-            <a class="repo-link" href="https://github.com/Yarikpro/BetterUI">Repository</a>
+            <a class="repo-link" href="projects.html#project1">Details →</a>
           </li>
           <li class="project">
             <p class="project-index">02</p>
             <div>
-              <h2><a href="projects.html#advanced-custom-roles">Advanced Custom Roles</a></h2>
-              <p>A plugin so SCP: Secret Laboratory hosts can add roles from config files.</p>
+              <h2>Hour of Code</h2>
+              <p>Our team taught a coding lesson in Azerbaijani to 5th–7th graders, who programmed an ocean-cleaning robot. I helped the students and edited the video.</p>
               <ul class="tags">
-                <li>Plugin</li>
-                <li>SCP:SL</li>
+                <li>TEACHING</li>
+                <li>TEAMWORK</li>
+                <li>VIDEO EDITING</li>
               </ul>
             </div>
-            <a class="repo-link" href="https://github.com/Yarikpro/AdvancedCustomRoles">Repository</a>
+            <a class="repo-link" href="projects.html#project2">Details →</a>
+          </li>
+          <li class="project">
+            <p class="project-index">03</p>
+            <div>
+              <h2>LEGO Mindstorms Robot</h2>
+              <p>We built and programmed a robot to drive through a track. Despite connection problems with the PC, we completed one track. I helped build the robot and edited the video.</p>
+              <ul class="tags">
+                <li>ROBOTICS</li>
+                <li>TROUBLESHOOTING</li>
+                <li>VIDEO EDITING</li>
+              </ul>
+            </div>
+            <a class="repo-link" href="projects.html#project3">Details →</a>
           </li>
         </ul>
         <dl class="facts">
@@ -117,10 +137,10 @@
   <footer class="site-footer">
     <div class="wrap footer-bar">
       <div>
-        <p class="footer-name">Yarik</p>
-        <p class="footer-note">Software engineer · Ada University</p>
+        <p class="footer-name">Yaroslav Medvediev</p>
+        <p class="footer-note">Computer Science · Ada University · International student</p>
       </div>
-      <p class="footer-copy">© <span data-year>2026</span></p>
+      <p class="footer-copy">© <time datetime="2026-12-07">07.12.2026</time></p>
       <a class="github-link" href="https://github.com/Yarikpro/Yarikpro.github.io" aria-label="GitHub">
         <svg viewBox="0 0 16 16" aria-hidden="true">
           <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
