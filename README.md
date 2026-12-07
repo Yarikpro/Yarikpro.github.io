@@ -1,12 +1,12 @@
-# Yaroslav's Portfolio
+# YAriktf2
 
-A personal portfolio website with Home, About, and Projects pages. It introduces Yaroslav, shares his background and skills, and highlights selected projects.
+Its my personal website, for futhure projects adding, and at same time as partfolio
 
 ## Live site
 
 [https://yarikpro.github.io/](https://yarikpro.github.io/)
 
-The GitHub Pages address currently returns a 404. Publish the site through GitHub Pages for the link to become live.
+Its can be acessed via link upper.
 
 ## Project structure
 
