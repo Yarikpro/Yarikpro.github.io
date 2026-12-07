@@ -402,12 +402,13 @@ p {
 
 .hero-photo {
   grid-area: photo;
-  width: min(200px, 62vw);
-  aspect-ratio: 4 / 5;
-  justify-self: center;
+  width: 100%;
+  height: auto;
+  align-self: center;
+  justify-self: stretch;
   border: var(--line);
   border-radius: 3px;
-  object-fit: cover;
+  object-fit: contain;
   box-shadow: 6px 6px 0 var(--black);
 }
 
@@ -823,6 +824,67 @@ p {
   font-size: 1rem;
 }
 
+.path-section {
+  padding-top: 0;
+}
+
+.path-wrap {
+  max-width: 56rem;
+}
+
+.path-section h2 {
+  margin-bottom: 1.25rem;
+}
+
+.path-timeline {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0 0 0 2rem;
+  list-style: none;
+}
+
+.path-timeline::before {
+  position: absolute;
+  top: 0.75rem;
+  bottom: 0.75rem;
+  left: calc(1rem - 2px);
+  width: 4px;
+  background: var(--black);
+  content: "";
+}
+
+.path-timeline li {
+  position: relative;
+  min-width: 0;
+  padding: 1rem;
+  border: var(--line);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.path-timeline li::before {
+  position: absolute;
+  z-index: 1;
+  top: 1.15rem;
+  left: -1.5rem;
+  width: 1rem;
+  height: 1rem;
+  border: 3px solid var(--black);
+  border-radius: 50%;
+  background: var(--pink);
+  content: "";
+}
+
+.path-timeline h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(0.95rem, 2.4vw, 1.15rem);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
 .projects-intro {
   font-weight: 700;
 }
@@ -1022,10 +1084,6 @@ p {
     padding-bottom: 3rem;
   }
 
-  .hero-photo {
-    width: min(240px, 45vw);
-  }
-
   .work-list,
   .project-list,
   .background-grid {
@@ -1086,17 +1144,23 @@ p {
     grid-template-areas:
       "photo intro"
       "photo aside";
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
     gap: 1.25rem 4rem;
   }
 
   .hero-photo {
-    width: min(100%, 360px);
-    justify-self: end;
+    width: 100%;
+    align-self: center;
+    justify-self: stretch;
   }
 
   .hero-grid > div {
     align-self: end;
+  }
+
+  .home-page .hero h1 {
+    font-size: clamp(2.4rem, 5vw, 4.5rem);
+    overflow-wrap: normal;
   }
 
   .hero-aside {
