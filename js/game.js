@@ -12,7 +12,7 @@
   var finalMessageLabel = achievementScreen.querySelector(".achievement-screen-label");
   var finalMessageHeading = achievementScreen.querySelector("h2");
   finalMessageLabel.hidden = true;
-  finalMessageHeading.textContent = "ACHIEVEMENT UNLOCKED: Now you know a lot about me. Rejoice, choom!";
+  finalMessageHeading.textContent = "ACHIEVEMENT UNLOCKED: Now you know a lot about me. Nice job choom!";
   var terminalStatus = document.querySelector(".terminal-status");
   var terminalStatusGroup = document.createElement("div");
   terminalStatusGroup.className = "terminal-status-group";
