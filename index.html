@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yarik — Home</title>
+  <meta name="description" content="Yaroslav is a computer science student interested in programming, technology, and game development.">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html">
+        <img src="images/mark.svg" alt="" width="30" height="30">
+        <span>Yarik</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Computer science student</p>
+          <h1>Yarik</h1>
+          <p class="lede">I build software other people can run and change: game-server plugins, small interface add-ons, and this website for Ada University.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="projects.html">View projects</a>
+            <a class="btn btn-ghost" href="about.html">About me</a>
+          </div>
+        </div>
+        <p class="hero-aside">Three public repositories. No framework on this site — just HTML, CSS, and JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="profile-section" aria-labelledby="profile-heading">
+      <div class="wrap">
+        <div class="profile-card">
+          <img class="profile-photo" src="images/profile.png" alt="Profile photo of Yaroslav" width="176" height="176" loading="lazy">
+          <p class="kicker">A little about me</p>
+          <h2 id="profile-heading">Curious by nature. Building with code.</h2>
+          <div class="profile-copy">
+            <p>My name is Yaroslav, and I am a computer science student with a strong interest in programming, technology, and game development. I have experience with C++ and Python and enjoy exploring how software and games are created.</p>
+            <p>I am particularly passionate about video games, especially titles from Valve, such as Team Fortress 2, Counter-Strike, and Half-Life. My long-term ambition is to become a professional game developer and contribute to creating and improving games.</p>
+            <p>I consider myself a helpful, responsible, and dedicated person. I enjoy learning new things, solving problems, and working with others. I always try to complete my responsibilities before relaxing and believe that continuous learning and practical experience are essential for personal and professional growth.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="selected-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="selected-heading">Selected work</h2>
+          <a href="projects.html">All projects</a>
+        </div>
+        <ul class="work-list">
+          <li class="project">
+            <p class="project-index">01</p>
+            <div>
+              <h2><a href="projects.html#better-ui">BetterUI</a></h2>
+              <p>An interface add-on that puts more options on screen, published under GPL-3.0.</p>
+              <ul class="tags">
+                <li>Interface</li>
+                <li>GPL-3.0</li>
+              </ul>
+            </div>
+            <a class="repo-link" href="https://github.com/Yarikpro/BetterUI">Repository</a>
+          </li>
+          <li class="project">
+            <p class="project-index">02</p>
+            <div>
+              <h2><a href="projects.html#advanced-custom-roles">Advanced Custom Roles</a></h2>
+              <p>A plugin so SCP: Secret Laboratory hosts can add roles from config files.</p>
+              <ul class="tags">
+                <li>Plugin</li>
+                <li>SCP:SL</li>
+              </ul>
+            </div>
+            <a class="repo-link" href="https://github.com/Yarikpro/AdvancedCustomRoles">Repository</a>
+          </li>
+        </ul>
+        <dl class="facts">
+          <div>
+            <dt>School project</dt>
+            <dd>Ada University</dd>
+          </div>
+          <div>
+            <dt>This site</dt>
+            <dd>HTML, CSS, JS</dd>
+          </div>
+          <div>
+            <dt>Code</dt>
+            <dd>Yarikpro</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <div>
+        <p class="footer-name">Yarik</p>
+        <p class="footer-note">Software engineer · Ada University</p>
+      </div>
+      <p class="footer-copy">© <span data-year>2026</span></p>
+      <a class="github-link" href="https://github.com/Yarikpro/Yarikpro.github.io" aria-label="GitHub">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
