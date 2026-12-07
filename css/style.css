@@ -823,6 +823,10 @@ p {
   font-size: 1rem;
 }
 
+.projects-intro {
+  font-weight: 700;
+}
+
 .background-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -914,6 +918,46 @@ p {
   transition: box-shadow 100ms ease, transform 100ms ease;
 }
 
+.footer-contacts {
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.contact-link,
+.github-link.contact-link {
+  display: inline-flex;
+  width: auto;
+  min-height: 2.75rem;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.65rem;
+  border: 2px solid var(--white);
+  border-radius: 3px;
+  background: var(--cyan);
+  box-shadow: 2px 2px 0 var(--white);
+  color: var(--black);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: box-shadow 100ms ease, transform 100ms ease, background 100ms ease;
+}
+
+.contact-link svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: 0 0 auto;
+}
+
+.contact-link:hover {
+  transform: translate(1px, 1px);
+  background: var(--pink);
+  box-shadow: 1px 1px 0 var(--white);
+}
+
 .github-link svg {
   width: 1.2rem;
   height: 1.2rem;
@@ -922,6 +966,10 @@ p {
 @media (min-width: 768px) {
   .wrap {
     width: min(var(--wrap), calc(100% - 3rem));
+  }
+
+  .footer-contacts {
+    flex: 0 1 auto;
   }
 
   .header-bar {

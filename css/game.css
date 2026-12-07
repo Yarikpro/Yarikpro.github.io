@@ -1,0 +1,417 @@
+.game-main {
+  padding: 2rem 0 3rem;
+}
+
+.game-wrap {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.game-intro h1 {
+  font-size: clamp(2.5rem, 11vw, 6rem);
+}
+
+.achievement-bar,
+.game-terminal {
+  min-width: 0;
+  border: var(--line);
+  box-shadow: var(--shadow);
+}
+
+.achievement-bar {
+  padding: 1rem;
+  background: var(--white);
+}
+
+.achievement-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.achievement-heading h2 {
+  font-size: clamp(1.2rem, 4vw, 1.7rem);
+}
+
+.achievement-heading p {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+#achievement-progress {
+  display: block;
+  width: 100%;
+  height: 0.85rem;
+  margin: 0.75rem 0;
+  border: 2px solid var(--black);
+  border-radius: 0;
+  background: #d3d3d3;
+  accent-color: var(--pink);
+}
+
+#achievement-progress::-webkit-progress-bar {
+  background: #d3d3d3;
+}
+
+#achievement-progress::-webkit-progress-value {
+  background: var(--pink);
+}
+
+#achievement-progress::-moz-progress-bar {
+  background: var(--pink);
+}
+
+.achievement-list,
+.command-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.achievement-badge {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.7rem;
+  border: 2px solid var(--black);
+  border-radius: 2px;
+  background: #d3d3d3;
+  color: #242424;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.achievement-badge.is-unlocked {
+  background: var(--pink);
+  color: var(--black);
+}
+
+.achievement-badge.badge-pop {
+  animation: badge-pop 260ms ease-out;
+}
+
+.bonus-achievement {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+}
+
+.bonus-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.secret-achievement {
+  min-height: 2.25rem;
+  padding-block: 0.3rem;
+}
+
+.game-terminal {
+  overflow: hidden;
+  background: var(--white);
+}
+
+.terminal-titlebar {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.6rem 1rem;
+  border-bottom: var(--line);
+  background: var(--yellow);
+  font-family: var(--display);
+  font-size: 0.9rem;
+}
+
+.terminal-status-group {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: auto;
+}
+
+.terminal-status {
+  padding: 0.15rem 0.4rem;
+  border: 2px solid var(--black);
+  background: var(--pink);
+  font-family: var(--body);
+  font-size: 0.7rem;
+}
+
+.trauma-eta {
+  display: inline-flex;
+  min-height: 1.75rem;
+  align-items: center;
+  padding: 0.1rem 0.35rem;
+  border: 2px solid var(--black);
+  background: #FF3B3B;
+  color: #fff;
+  font-family: var(--body);
+  font-size: 0.65rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.trauma-eta[hidden] {
+  display: none;
+}
+
+.terminal-screen {
+  min-height: 12rem;
+  max-height: 25rem;
+  overflow: auto;
+  padding: 1rem;
+  background: var(--black);
+  color: var(--white);
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: clamp(0.875rem, 2vw, 1rem);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.terminal-screen p {
+  margin: 0 0 0.75rem;
+}
+
+.terminal-screen p:last-child {
+  margin-bottom: 0;
+}
+
+.terminal-screen a {
+  color: var(--yellow);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.terminal-screen a:hover,
+.terminal-screen a:focus-visible {
+  color: var(--pink);
+}
+
+.terminal-command-echo {
+  color: var(--yellow);
+}
+
+.terminal-form {
+  padding: 0.85rem 1rem 0;
+}
+
+.trauma-choice-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.85rem 1rem 0;
+}
+
+.trauma-choice-buttons[hidden] {
+  display: none;
+}
+
+.terminal-form label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.terminal-input-row {
+  display: flex;
+  min-height: 3rem;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  border: 2px solid var(--black);
+  background: var(--black);
+  color: var(--yellow);
+}
+
+.terminal-prompt {
+  flex: 0 0 auto;
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-weight: 700;
+}
+
+.terminal-input-row input {
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.25rem;
+  border: 0;
+  outline-offset: 2px;
+  background: transparent;
+  color: var(--white);
+  caret-color: var(--pink);
+  font: inherit;
+}
+
+.terminal-input-row input:focus-visible {
+  outline: 2px solid var(--yellow);
+}
+
+.terminal-cursor {
+  flex: 0 0 auto;
+  color: var(--pink);
+  animation: cursor-blink 900ms steps(2, start) infinite;
+}
+
+.terminal-submit {
+  min-height: 2.75rem;
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.command-buttons {
+  padding: 0.85rem 1rem 1rem;
+}
+
+.command-buttons button,
+.trauma-choice-buttons button {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--black);
+  border-radius: 2px;
+  background: var(--cyan);
+  box-shadow: 2px 2px 0 var(--black);
+  color: var(--black);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  touch-action: manipulation;
+}
+
+.command-buttons button:hover,
+.command-buttons button:focus-visible,
+.trauma-choice-buttons button:hover,
+.trauma-choice-buttons button:focus-visible {
+  transform: translate(1px, 1px);
+  background: var(--pink);
+  box-shadow: 1px 1px 0 var(--black);
+}
+
+.command-buttons .trauma-command-button,
+.command-buttons .trauma-command-button:hover,
+.command-buttons .trauma-command-button:focus-visible {
+  background: #FF3B3B;
+  color: #fff;
+}
+
+.trauma-image {
+  display: block;
+  box-sizing: border-box;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 240px;
+  margin: 0 auto 0.75rem;
+  border: 3px solid #000;
+  object-fit: contain;
+}
+
+.trauma-countdown {
+  margin: 0 0 0.75rem;
+  color: var(--yellow);
+  font-size: 1.75rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  text-align: center;
+}
+
+.storage-note {
+  margin: 0 1rem 1rem;
+  padding: 0.6rem 0.75rem;
+  border: 2px solid var(--black);
+  background: var(--pink);
+  color: var(--black);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.achievement-screen {
+  margin: 0 1rem 1rem;
+  padding: 1rem;
+  border: var(--line);
+  background: var(--pink);
+  box-shadow: var(--shadow);
+}
+
+.achievement-screen[hidden] {
+  display: none;
+}
+
+.achievement-screen-label {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.achievement-screen h2 {
+  font-size: clamp(1.45rem, 6vw, 2.4rem);
+}
+
+.achievement-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.achievement-actions .btn {
+  margin: 0;
+}
+
+@keyframes badge-pop {
+  0% { transform: scale(0.85); }
+  65% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+@keyframes cursor-blink {
+  50% { opacity: 0; }
+}
+
+@media (min-width: 768px) {
+  .game-main {
+    padding-block: 3.5rem 4rem;
+  }
+
+  .achievement-bar {
+    padding: 1.25rem;
+  }
+
+  .terminal-screen {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .trauma-image {
+    max-height: 180px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .achievement-badge.badge-pop,
+  .terminal-cursor,
+  .trauma-image,
+  .trauma-countdown {
+    animation: none;
+    transition: none;
+  }
+}

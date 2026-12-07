@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yaroslav Medvediev — YARIKTF2.EXE</title>
+  <meta name="description" content="Discover facts about Yaroslav Medvediev in an interactive terminal quest.">
+  <link rel="icon" href="images/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body class="game-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html">
+        <img src="images/yarik.webp" alt="Yariktf2 logo" width="40" height="30">
+        <span>Yariktf2</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="game.html" aria-current="page">Play</a></li>
+          <li><button class="secret-nav-button" type="button" aria-label="Secret button">:3</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="game-main">
+    <div class="wrap game-wrap">
+      <section class="game-intro">
+        <p class="kicker">Interactive about</p>
+        <h1>YARIKTF2.EXE</h1>
+      </section>
+
+      <section class="achievement-bar" aria-labelledby="achievement-title">
+        <div class="achievement-heading">
+          <h2 id="achievement-title">Achievements</h2>
+          <p id="achievement-count">Achievements: 0 / 7</p>
+        </div>
+        <progress id="achievement-progress" max="7" value="0" aria-label="Achievements unlocked">0%</progress>
+        <ul class="achievement-list">
+          <li class="achievement-badge" data-achievement="whoami">WHO IS HE</li>
+          <li class="achievement-badge" data-achievement="education">EDUCATION</li>
+          <li class="achievement-badge" data-achievement="skills">SKILLS</li>
+          <li class="achievement-badge" data-achievement="projects">PROJECTS</li>
+          <li class="achievement-badge" data-achievement="hobbies">HOBBIES</li>
+          <li class="achievement-badge" data-achievement="contact">CONTACT</li>
+          <li class="achievement-badge" data-achievement="help">HELP</li>
+        </ul>
+        <div class="bonus-achievement">
+          <span class="bonus-label">Bonus</span>
+          <span class="achievement-badge secret-achievement" id="secret-achievement">SECRET FOUND</span>
+        </div>
+      </section>
+
+      <section class="game-terminal" aria-label="YARIKTF2.EXE terminal">
+        <div class="terminal-titlebar">
+          <span>YARIKTF2.EXE v1.0</span>
+          <span class="terminal-status">READY</span>
+        </div>
+        <div class="terminal-screen" id="game-output" role="log" aria-live="polite" aria-relevant="additions text"></div>
+        <form class="terminal-form" id="game-form">
+          <label for="game-input">Enter a command</label>
+          <div class="terminal-input-row">
+            <span class="terminal-prompt" aria-hidden="true">$</span>
+            <input id="game-input" name="command" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Terminal command">
+            <span class="terminal-cursor" aria-hidden="true">▌</span>
+            <button class="btn btn-primary terminal-submit" type="submit">Run</button>
+          </div>
+        </form>
+        <div class="trauma-choice-buttons" id="trauma-choice-buttons" aria-label="Trauma Team subscription response" hidden>
+          <button type="button" data-trauma-answer="yes">YES</button>
+          <button type="button" data-trauma-answer="no">NO</button>
+        </div>
+        <div class="command-buttons" aria-label="Command shortcuts">
+          <button type="button" data-command="help">help</button>
+          <button type="button" data-command="who is he">who is he</button>
+          <button type="button" data-command="education">education</button>
+          <button type="button" data-command="skills">skills</button>
+          <button type="button" data-command="projects">projects</button>
+          <button type="button" data-command="hobbies">hobbies</button>
+          <button type="button" data-command="contact">contact</button>
+          <button type="button" data-command="clear">clear</button>
+          <button type="button" class="trauma-command-button" data-command="trauma team">trauma team</button>
+        </div>
+        <p class="storage-note" id="storage-note" role="status" hidden></p>
+        <section class="achievement-screen" id="achievement-screen" aria-live="polite" hidden>
+          <p class="achievement-screen-label">ACHIEVEMENT UNLOCKED:</p>
+          <h2>You know Yariktf2 now!</h2>
+          <div class="achievement-actions">
+            <a class="btn btn-primary" href="projects.html">See my projects</a>
+            <button class="btn btn-ghost" id="play-again" type="button">Play again</button>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bar">
+      <div>
+        <p class="footer-name">Yaroslav Medvediev</p>
+        <p class="footer-note">Computer Science · Ada University · International student</p>
+      </div>
+      <p class="footer-copy">© <time datetime="2026-12-07">07.12.2026</time></p>
+      <a class="github-link" href="https://github.com/Yarikpro/Yarikpro.github.io" aria-label="GitHub" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true">
+          <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
