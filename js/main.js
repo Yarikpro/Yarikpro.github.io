@@ -4,6 +4,18 @@
   var nav = document.querySelector("#site-nav");
   var year = document.querySelector("[data-year]");
   var label = toggle ? toggle.querySelector(".sr-only") : null;
+  var secretButton = document.querySelector(".secret-nav-button");
+  var secretContent = document.querySelector("#secret-content");
+  var secretClicks = 0;
+
+  if (secretContent) {
+    if (sessionStorage.getItem("secret-page-unlocked") === "true") {
+      sessionStorage.removeItem("secret-page-unlocked");
+      secretContent.hidden = false;
+    } else {
+      window.location.replace("index.html");
+    }
+  }
 
   if (year) {
     year.textContent = String(new Date().getFullYear());
@@ -41,6 +53,20 @@
       setOpen(false);
     });
   });
+
+  if (secretButton) {
+    secretButton.addEventListener("click", function () {
+      secretClicks += 1;
+      if (secretClicks === 3) {
+        sessionStorage.setItem("secret-page-unlocked", "true");
+        window.location.href = "secret.html";
+      }
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!secretButton.contains(event.target)) secretClicks = 0;
+    });
+  }
 
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape") {

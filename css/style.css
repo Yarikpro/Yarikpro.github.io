@@ -158,6 +158,77 @@ p {
   line-height: 1.65;
 }
 
+.secret-page {
+  padding: 2rem 0 4rem;
+}
+
+.secret-page > .wrap {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.secret-panel,
+.secret-art-card {
+  min-width: 0;
+  padding: clamp(1rem, 4vw, 1.5rem);
+  border: var(--line);
+  border-radius: 3px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.secret-panel h2,
+.secret-fursona h2 {
+  margin-bottom: 0.75rem;
+}
+
+.secret-panel p {
+  margin: 0.75rem 0 0;
+  color: var(--ink-soft);
+}
+
+.secret-intro h1 {
+  font-size: clamp(2.4rem, 9vw, 5.5rem);
+}
+
+.secret-intro .lede {
+  margin-top: 1rem;
+}
+
+.secret-fursona-grid {
+  display: grid;
+  grid-template-areas:
+    "art"
+    "copy";
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.secret-art-card {
+  display: flex;
+  grid-area: art;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.secret-art-card img {
+  width: 100%;
+  max-width: 26rem;
+  max-height: 38rem;
+  border: 2px solid var(--black);
+  border-radius: 3px;
+  object-fit: cover;
+}
+
+.secret-fursona-copy {
+  grid-area: copy;
+}
+
+.secret-fun .btn {
+  margin-top: 1rem;
+}
+
 .site-header {
   position: sticky;
   z-index: 30;
@@ -276,7 +347,8 @@ p {
   list-style: none;
 }
 
-.site-nav a {
+.site-nav a,
+.site-nav .secret-nav-button {
   display: flex;
   min-height: 3rem;
   align-items: center;
@@ -288,6 +360,20 @@ p {
   font-weight: 700;
   text-decoration: none;
   text-transform: uppercase;
+}
+
+.site-nav .secret-nav-button {
+  width: 100%;
+  justify-content: flex-start;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.72;
+  text-align: left;
+}
+
+.site-nav .secret-nav-button:hover {
+  opacity: 1;
 }
 
 .site-nav a[aria-current="page"] {
@@ -859,13 +945,28 @@ p {
     gap: clamp(0.5rem, 2vw, 1.25rem);
   }
 
-  .site-nav a {
+  .site-nav a,
+  .site-nav .secret-nav-button {
     min-height: 3rem;
     padding-inline: 0.65rem;
   }
 
+  .site-nav .secret-nav-button {
+    width: auto;
+  }
+
   .hero {
     padding-top: 3.5rem;
+  }
+
+  .secret-page {
+    padding-block: 3.5rem;
+  }
+
+  .secret-fursona-grid {
+    grid-template-areas: "copy art";
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: stretch;
   }
 
   .hero-grid {
@@ -974,7 +1075,8 @@ p {
 }
 
 @media (hover: hover) {
-  .site-nav a:hover {
+  .site-nav a:hover,
+  .site-nav .secret-nav-button:hover {
     background: var(--cyan);
     border-color: var(--black);
     box-shadow: 2px 2px 0 var(--black);
